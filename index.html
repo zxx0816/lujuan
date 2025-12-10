@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>甜莓日记 - 个人博客</title>
+    <!-- 引入CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入字体图标（可选） -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 花瓣容器（用于动态生成花瓣） -->
+    <div id="petal-container"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">甜莓日记 <i class="fas fa-strawberry"></i></h1>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#blog">博客</a></li>
+                <li><a href="#contact">联系我</a></li>
+            </ul>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- 首页banner -->
+    <section id="home" class="banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>把温柔藏进文字里</h2>
+                <p>记录生活的美好，分享成长的点滴</p>
+                <a href="#blog" class="btn">查看我的博客</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我 <i class="fas fa-heart"></i></h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="1.jpg" alt="个人头像">
+                </div>
+                <div class="about-text">
+                    <h3>你好，我是卢娟</h3>
+                    <p>一枚热爱生活的00后，喜欢拍照和拍点抖音低脂小视频，还喜欢用文字记录日常，分享读书、旅行、手作的小美好。</p>
+                    <p>愿我的文字能给你带来一点点温暖，一点点治愈，就像春天的樱花，夏天的晚风，秋天的落叶，冬天的暖阳。</p>
+                    <div class="social-links">
+                        <a href="https://weibo.com/u/8487220082" target="_blank"><i class="fab fa-weibo"></i></a>
+                        
+                        <a href="https://www.douyin.com/u/25.8.14lk" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        
+                        
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 博客列表 -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">我的博客 <i class="fas fa-book"></i></h2>
+            <div class="blog-grid">
+                <!-- 博客卡片1 -->
+                <div class="blog-card">
+                    <img src="2.jpg" alt="博客封面">
+                    <div class="blog-card-content">
+                        <span class="blog-date">2025-10-19</span>
+                        <h3>秋天里的小确幸</h3>
+                        <p>微风、树叶、奶茶，构成了秋天最美好的画面...</p>
+                        <a href="#" class="btn btn-sm">阅读更多</a>
+                    </div>
+                </div>
+                <!-- 博客卡片2 -->
+                <div class="blog-card">
+                    <img src="3.jpg" alt="博客封面">
+                    <div class="blog-card-content">
+                        <span class="blog-date">2025-07-03</span>
+                        <h3>一个人的治愈旅行</h3>
+                        <p>在陌生的城市，遇见不一样的风景，也遇见更好的自己...</p>
+                        <a href="#" class="btn btn-sm">阅读更多</a>
+                    </div>
+                </div>
+                <!-- 博客卡片3（低脂抖音手势舞视频） -->
+                <div class="blog-card">
+                     <div class="video-thumbnail">
+                         <a href="https://v.douyin.com/dcJ3ii0BDNg/" target="_blank">
+                         <!-- 可替换为手势舞封面图，比如元气减脂手势舞截图 -->
+                         <img src="4.jpg" alt="低脂手势舞视频封面">
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                         </a>
+                </div>
+                    <div class="blog-card-content">
+                       <span class="blog-date">2025-03-18</span>
+                       <h3>跟风低脂手势舞挑战：轻松拿捏</h3>
+                       <p>点击封面观看低脂手势舞，0难度一学就会...</p>
+                       <a href="https://v.douyin.com/dcJ3ii0BDNg/" target="_blank" class="btn btn-sm">观看视频</a>
+                    </div>
+              </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我 <i class="fas fa-envelope"></i></h2>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">你的名字</label>
+                        <input type="text" id="name" placeholder="请输入你的名字" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">你的邮箱</label>
+                        <input type="email" id="email" placeholder="请输入你的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言内容</label>
+                        <textarea id="message" rows="5" placeholder="想说的话都可以告诉我~" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">发送留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 甜莓日记 - 所有美好都值得被记录</p>
+        </div>
+    </footer>
+
+    <!-- 引入JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
